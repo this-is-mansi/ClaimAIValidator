@@ -1,0 +1,13 @@
+@{
+    ViewData["Title"] = "Claim Validator";
+}
+
+<h2>Claim Validator Demo</h2>
+
+<form asp-action="Upload" method="post" enctype="multipart/form-data">
+    <div>
+        <input type="file" name="pdfFile" accept=".pdf" />
+    </div>
+    <br />
+    <button type="submit">Submit Claim</button>
+</form>
